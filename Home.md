@@ -24,6 +24,6 @@
 >         MakeFileC("test.txt", "Hello Every one");
 ***
 >         [DllImport("EZAPI-V1.dll", CharSet = CharSet.Unicode)]
->         public static extern string FTP(string HOST, string USER, string PASSWORD, string FILE, string FILEDESTINATION);
+>         public static extern string FTP(string HOST, string USER, string PASSWORD, int PORT, string FILE, string FILEDESTINATION);
 
 >         FTP("Google.com", "user12340", "password12340", "test.txt", "LOGS/test.txt");
