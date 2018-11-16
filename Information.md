@@ -1,5 +1,7 @@
 >`SleepC` - `public static extern void SleepC(int time);` - `time` amount of time  - ex; `SleepC(5000);`
 
+***
+
 >`ExitC` - `public static extern void ExitC(int code);` - `code` exit the program and return a value of 10 - ex; `ExitC(10);`
 
 >`MessageC` - `public static extern void MessageC(string Message);` - `Message` string message - ex; `MessageC("hello");`
