@@ -1,0 +1,29 @@
+>         [DllImport("EZAPI-V1.dll", CharSet = CharSet.Unicode)]
+>         public static extern void SleepC(int time);
+
+>         SleepC(5000);
+***
+>         [DllImport("EZAPI-V1.dll", CharSet = CharSet.Unicode)]
+>         public static extern void ExitC(int code);
+
+>         ExitC(10);
+***
+>         [DllImport("EZAPI-V1.dll", CharSet = CharSet.Unicode)]
+>         public static extern void MessageC(string Message);
+
+>         MessageC("hello");
+***
+>         [DllImport("EZAPI-V1.dll", CharSet = CharSet.Unicode)]
+>         public static extern string GetHwid();
+
+>         GetHwid(); //return to a value
+***
+>         [DllImport("EZAPI-V1.dll", CharSet = CharSet.Unicode)]
+>         public static extern string MakeFileC(string Filename, string Write);
+
+>         MakeFileC("test.txt", "Hello Every one");
+***
+>         [DllImport("EZAPI-V1.dll", CharSet = CharSet.Unicode)]
+>         public static extern string FTP(string HOST, string USER, string PASSWORD, string FILE, string FILEDESTINATION);
+
+>         FTP("Google.com", "user12340", "password12340", "test.txt", "LOGS/test.txt");
