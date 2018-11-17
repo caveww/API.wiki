@@ -1,4 +1,6 @@
->`MSGBoxC` - `        public static extern string MSGBoxC(string TITLE, string MESSAGE);` - `TITLE` is the textbox title - `MESSAGE` is the textbox message - ex; `MSGBoxC("hello", "test");`
+ >`GetPublicIP` - `public static extern string GetPublicIP();` - return to a value - ex; `GetPublicIP();`
+***
+>`MSGBoxC` - `public static extern string MSGBoxC(string TITLE, string MESSAGE);` - `TITLE` is the textbox title - `MESSAGE` is the textbox message - ex; `MSGBoxC("hello", "test");`
 ***
 >`SleepC` - `public static extern void SleepC(int TIME);` - `TIME` amount of time  - ex; `SleepC(5000);`
 
